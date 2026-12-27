@@ -11,7 +11,7 @@ Your watch together feature is now fully functional with real-time synchronizati
 First, you need to install Node.js packages:
 
 ```bash
-cd /Users/faresfadly/Desktop/stream-x-website
+cd stream-x-website
 npm install
 ```
 
