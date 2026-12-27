@@ -6,7 +6,7 @@
 
 #### Step 1: Start the Server
 ```bash
-cd /Users/faresfadly/Desktop/stream-x-website
+cd stream-x-website
 npm start
 ```
 
